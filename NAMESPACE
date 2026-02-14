@@ -1,0 +1,7 @@
+# Generated manually for the course package assignment
+export(create_game)
+export(select_door)
+export(open_goat_door)
+export(change_door)
+export(determine_winner)
+export(play_game)

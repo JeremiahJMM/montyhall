@@ -1,0 +1,15 @@
+Package: montyhall
+Type: Package
+Title: Simulate the Monty Hall Problem
+Version: 0.0.0.9000
+Authors@R: person(given = "Jeremiah", family = "Morris", role = c("aut", "cre"), email = "jeremiah.morris@example.com")
+Description: Implements the classic Monty Hall Problem ("Let's Make a Deal") as
+    a set of small functions that represent each step of the game and a wrapper
+    that plays the game for both stay and switch strategies.
+License: CC BY-NC-SA 4.0
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
